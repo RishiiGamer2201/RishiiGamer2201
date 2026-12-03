@@ -21,6 +21,7 @@ Most of my work sits on one problem: a model that sounds right is not the same a
 **Currently:**
 
 - First paper accepted: the WVAQ Workshop at WACV 2027, released as [TrustUIQA](https://github.com/TrustUIQA/TrustUIQA) ([paper](https://arxiv.org/abs/2611.18429)).
+- Preprint: [Single-Database Rewards Are Hackable](https://arxiv.org/abs/2611.34363) (second author), counterfactual execution for text-to-SQL RL.
 - Under review: two papers at CVPR 2027 (first author on one) and one at ECIR 2027.
 - Researcher at the [Vision and Interpretability Lab (VAIL)](https://www.vai-lab.org/), working on computer vision research.
 - Research Collaborator at UMTRI with Dr. Arpan Kusari: material segmentation and sim-to-real transfer (computer vision).
@@ -30,7 +31,7 @@ Most of my work sits on one problem: a model that sounds right is not the same a
 
 | Project | What it is | Notable |
 | --- | --- | --- |
-| **[Counterfactual SQL Rewards](https://github.com/RishiiGamer2201/sexsi_hack)** | Pays an RL text-to-SQL agent only if its query is also right on hidden counterfactual copies of the database. Lexsi Labs hackathon, three-person team. | Paid reward hacks fell from 54.1% to 1.9% and paid buggy queries from 29.5% to 16.8%, with 0 of 2,847 correct queries rejected. LoRA SFT + GRPO on Tiny Aya (3.35B) for about $11 of GPU. [Article](https://huggingface.co/spaces/sqlcf-lexsi/counterfactual-sql-article), [demo](https://huggingface.co/spaces/sqlcf-lexsi/counterfactual-sql-demo). |
+| **[Counterfactual SQL Rewards](https://github.com/RishiiGamer2201/counterfactual-sql-rewards)** | Pays an RL text-to-SQL agent only if its query is also right on hidden counterfactual copies of the database. Lexsi Labs hackathon (top 10% of 369), three-person team, then written up as an [arXiv preprint](https://arxiv.org/abs/2611.34363). | Paid reward hacks fell from 54.1% to 1.9% and paid buggy queries from 29.5% to 16.8%, with 0 of 2,847 correct queries rejected. 8.1% to 14.9% of passes from 8 published Spider systems fail a test-suite database. [Paper](https://arxiv.org/abs/2611.34363), [models and data](https://huggingface.co/counterfactual-sql), [demo](https://huggingface.co/spaces/counterfactual-sql/counterfactual-sql-demo). |
 | **[Sherpa](https://github.com/RishiiGamer2201/sherpa)** | Terminal assistant that explains command output and errors using a local GGUF model. | Published to PyPI as [`sherpa-dev`](https://pypi.org/project/sherpa-dev/). No API key, no network after model download. `pip install sherpa-dev` |
 | **[Nyaya Navigator](https://github.com/RishiiGamer2201/Gemma_Hack)** | Offline English/Hindi/Hinglish legal-information navigator. | 6,845 chunks from 30 official law PDFs. BM25 + EmbeddingGemma fused by reciprocal rank, with citation gates and refusal on unsupported claims. |
 | **[PolyAgent CI](https://github.com/RishiiGamer2201/polyagent-ci)** | Orchestrates four coding agents across isolated Git worktrees. | Dependency-aware DAG with cycle detection, topological scheduling, contract review and test-gated merges. |

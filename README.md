@@ -23,7 +23,7 @@ Most of my work sits on one problem: a model that sounds right is not the same a
 - First paper accepted: the WVAQ Workshop at WACV 2027, released as [TrustUIQA](https://github.com/TrustUIQA/TrustUIQA) ([paper](https://arxiv.org/abs/2611.18429)).
 - Under review: two papers at CVPR 2027 (first author on one) and one at ECIR 2027.
 - Researcher at the [Vision and Interpretability Lab (VAIL)](https://www.vai-lab.org/), working on computer vision research.
-- Leading the next version of a material perception benchmark with Dr. Arpan Kusari at UMTRI, University of Michigan.
+- Research on material segmentation and sim-to-real transfer (computer vision).
 
 
 ## Featured work
@@ -63,7 +63,7 @@ In **GSSoC 2026** I placed **1,662 of 47,951** (top 3.5%), with 2,507 points and
 Details of unpublished work stay private until it is published. This is where I work and what I do.
 
 - **Knowledge graphs and LLMs** at AIMS-DTU, under Prof. Dinesh K. Vishwakarma. Knowledge-graph completion and LLM-built knowledge graphs, starting from reproduced TransE and RotatE baselines on FB15k-237 and WN18RR. One paper from this work is under review at ECIR 2027.
-- **Material perception** with Dr. Arpan Kusari at UMTRI, University of Michigan (remote). Leading the next version of the MatPredict benchmark for material segmentation and inverse rendering.
+- **Material segmentation and sim-to-real transfer** with Dr. Arpan Kusari (remote, independent collaboration).
 - **Physical reasoning in vision** at VAIL. Led the real-world data collection for a physics-judge benchmark paper, now under review at CVPR 2027.
 - **Open-vocabulary object detection** at VAIL. First author of a paper under review at CVPR 2027.
 - **Underwater image quality.** First author of an accepted paper at the WVAQ Workshop at WACV 2027, with Prof. Dinesh K. Vishwakarma. We tested whether 73 no-reference quality metrics agree with human judgments, and released everything as TrustUIQA: [paper](https://arxiv.org/abs/2611.18429), [code](https://github.com/TrustUIQA/TrustUIQA) and [data](https://huggingface.co/datasets/TrustUIQA/TrustUIQA).

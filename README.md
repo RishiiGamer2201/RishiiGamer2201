@@ -22,7 +22,7 @@ Most of my work sits on one problem: a model that sounds right is not the same a
 
 - First paper accepted: the WVAQ Workshop at WACV 2027, released as [TrustUIQA](https://github.com/TrustUIQA/TrustUIQA) ([paper](https://arxiv.org/abs/2611.18429)).
 - Preprint: [Single-Database Rewards Are Hackable](https://arxiv.org/abs/2611.34363) (second author), counterfactual execution for text-to-SQL RL.
-- Under review: two papers at CVPR 2027 (first author on one) and one at ECIR 2027.
+- Under review: two papers at CVPR 2027 (first author on one).
 - Researcher at the [Vision and Interpretability Lab (VAIL)](https://www.vai-lab.org/), working on computer vision research.
 - Research Collaborator at UMTRI with Dr. Arpan Kusari: material segmentation and sim-to-real transfer (computer vision).
 
@@ -63,7 +63,7 @@ In **GSSoC 2026** I placed **1,662 of 47,951** (top 3.5%), with 2,507 points and
 
 Details of unpublished work stay private until it is published. This is where I work and what I do.
 
-- **Knowledge graphs and LLMs** at AIMS-DTU, under Prof. Dinesh K. Vishwakarma. Knowledge-graph completion and LLM-built knowledge graphs, starting from reproduced TransE and RotatE baselines on FB15k-237 and WN18RR. One paper from this work is under review at ECIR 2027.
+- **Knowledge graphs and LLMs** at AIMS-DTU, under Prof. Dinesh K. Vishwakarma. Knowledge-graph completion and LLM-built knowledge graphs, starting from reproduced TransE and RotatE baselines on FB15k-237 and WN18RR.
 - **Material segmentation and sim-to-real transfer** at UMTRI with Dr. Arpan Kusari (remote research collaborator).
 - **Physical reasoning in vision** at VAIL. Led the real-world data collection for a physics-judge benchmark paper, now under review at CVPR 2027.
 - **Open-vocabulary object detection** at VAIL. First author of a paper under review at CVPR 2027.

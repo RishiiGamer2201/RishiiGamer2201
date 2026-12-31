@@ -20,7 +20,7 @@ Most of my work sits on one problem: a model that sounds right is not the same a
 
 **Currently:**
 
-- First paper accepted: the WVAQ Workshop at WACV 2027, released as [TrustUIQA](https://github.com/TrustUIQA/TrustUIQA) ([paper](https://arxiv.org/abs/2611.18429)).
+- First paper published: the WVAQ Workshop at WACV 2027, released as [TrustUIQA](https://github.com/TrustUIQA/TrustUIQA) ([paper](https://openaccess.thecvf.com/content/WACV2027W/WVAQ/html/Singh_Do_Underwater_Image_Quality_Metrics_Agree_with_Human_Perception_A_WACVW_2027_paper.html)).
 - Preprint: [Single-Database Rewards Are Hackable](https://arxiv.org/abs/2611.34363) (second author), counterfactual execution for text-to-SQL RL.
 - Under review: two papers at CVPR 2027 (first author on one).
 - Researcher at the [Vision and Interpretability Lab (VAIL)](https://www.vai-lab.org/), working on computer vision research.
@@ -67,12 +67,12 @@ Details of unpublished work stay private until it is published. This is where I 
 - **Material segmentation and sim-to-real transfer** at UMTRI with Dr. Arpan Kusari (remote research collaborator).
 - **Physical reasoning in vision** at VAIL. Led the real-world data collection for a physics-judge benchmark paper, now under review at CVPR 2027.
 - **Open-vocabulary object detection** at VAIL. First author of a paper under review at CVPR 2027.
-- **Underwater image quality.** First author of an accepted paper at the WVAQ Workshop at WACV 2027, with Prof. Dinesh K. Vishwakarma. We tested whether 73 no-reference quality metrics agree with human judgments, and released everything as TrustUIQA: [paper](https://arxiv.org/abs/2611.18429), [code](https://github.com/TrustUIQA/TrustUIQA) and [data](https://huggingface.co/datasets/TrustUIQA/TrustUIQA).
+- **Underwater image quality.** First author of a published paper at the WVAQ Workshop at WACV 2027, with Prof. Dinesh K. Vishwakarma. We tested whether 73 no-reference quality metrics agree with human judgments, and released everything as TrustUIQA: [paper](https://openaccess.thecvf.com/content/WACV2027W/WVAQ/html/Singh_Do_Underwater_Image_Quality_Metrics_Agree_with_Human_Perception_A_WACVW_2027_paper.html), [code](https://github.com/TrustUIQA/TrustUIQA) and [data](https://huggingface.co/datasets/TrustUIQA/TrustUIQA).
 - **Underwater restoration on the edge.** Restoration lead and Jetson pipeline owner for the five-person AIMS-DTU team, mentored by Prof. Dinesh K. Vishwakarma, that placed **first overall** of 9 ranked teams in the MaCVi 2027 EURS challenge (WACV 2027 workshop): first in the embedded Jetson AGX Orin track and second in the unconstrained track. Our embedded model does restoration and segmentation in 0.74M parameters and 11.4 GFLOPs at 32 FPS. Code: [Track 1](https://github.com/RishiiGamer2201/eurs-macvi2027-aimslabs-track1), [Track 2](https://github.com/RishiiGamer2201/eurs-macvi2027-aimslabs-track2). Co-author of the challenge overview paper, accepted at the WACV 2027 Workshops.
 - **Learn2Design 2026** (NeurIPS 2026 Competition Track), solo. Gravitational-wave detector design optimization in a differentiable JAX simulator. Ranked 64 of 110, with a mean score better than the strongest organizer baseline. Also reported a starter-code inconsistency in [issue #25](https://github.com/artificial-scientist-lab/Learn2Design-2026/issues/25), acknowledged by the maintainers.
 - **Gemma 4 Developer Agent Competition** (Kaggle, 7,142 teams), solo. Coding agents on Gemma 4 and Google ADK that fix real GitHub issues. Top 30%. Built a calibrated grader (127 of 129 reference fixes reproduced) and an evaluation pipeline, then ran 12+ controlled agent experiments; none beat the measured noise floor, which is the finding. [Writeup](https://kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/where-the-minutes-go-measurement-before-tuning-fo), [data](https://kaggle.com/datasets/rishiikumarsingh/gemma4-agent-measurement).
 
-**Publication:** R. K. Singh, A. Rajput, D. K. Vishwakarma. "Do Underwater Image Quality Metrics Agree with Human Perception? A Benchmark with Human Choices, Simple Edits and Generative Drift." WVAQ Workshop at WACV 2027 (accepted). [arXiv:2611.18429](https://arxiv.org/abs/2611.18429)
+**Publication:** R. K. Singh, A. Rajput, D. K. Vishwakarma. "Do Underwater Image Quality Metrics Agree with Human Perception? A Benchmark with Human Choices, Simple Edits and Generative Drift." In WACV 2027 Workshops (WVAQ). [CVF Open Access](https://openaccess.thecvf.com/content/WACV2027W/WVAQ/html/Singh_Do_Underwater_Image_Quality_Metrics_Agree_with_Human_Perception_A_WACVW_2027_paper.html), [arXiv:2611.18429](https://arxiv.org/abs/2611.18429)
 
 
 ## Stack
